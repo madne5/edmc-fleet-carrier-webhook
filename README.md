@@ -31,7 +31,7 @@
 2. Склонируйте репозиторий сразу в папку плагина:
 
    ```bat
-   git clone <URL-этого-репозитория> "%LOCALAPPDATA%\EDMarketConnector\plugins\fleet_carrier_webhook"
+   git clone https://github.com/madne5/edmc-fleet-carrier-webhook.git "%LOCALAPPDATA%\EDMarketConnector\plugins\fleet_carrier_webhook"
    ```
 
    Либо скачайте архив и распакуйте его так, чтобы получилось:
@@ -96,3 +96,5 @@ python -m unittest discover -s tests -p "test_*.py"
 39 тестов: ядро, рендер, Discord-клиент, публикация, миграция, интеграция.
 
 Подробная документация: [docs/README.full.md](docs/README.full.md).
+
+Репозиторий: https://github.com/madne5/edmc-fleet-carrier-webhook
